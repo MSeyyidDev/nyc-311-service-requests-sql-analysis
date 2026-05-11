@@ -10,6 +10,16 @@ a city-scale operations team and answers questions a real ops analyst
 would ask: *what's getting reported, where, by whom, how fast does it
 get closed, and what's wrong with the data?*
 
+## Recruiter skim
+
+| Item | Detail |
+|---|---|
+| Dataset | NYC Open Data 311 service requests |
+| Scope | 50k-row API snapshot plus committed 1k-row sample for CI |
+| Tools | SQL, Python, Pandas, SQLite, Matplotlib, pytest |
+| Main signal | Operational analysis plus explicit data-quality rules |
+| Best artifacts | [`sql/analysis_queries.sql`](sql/analysis_queries.sql), [`sql/quality_checks.sql`](sql/quality_checks.sql), [`reports/data_quality_report.md`](reports/data_quality_report.md), [`reports/figures/`](reports/figures/) |
+
 ## Why this dataset
 
 NYC 311 is one of the largest publicly accessible ticketing systems in
